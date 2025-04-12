@@ -13,6 +13,8 @@ from io import BytesIO
 import uuid
 import tempfile
 
+import utils.transport
+import utils.session
 # Load environment variables
 load_dotenv()
 
